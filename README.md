@@ -1,19 +1,15 @@
 # THOMAS Henwood 👋
 
-**Stagiaire Développeur Full-Stack (C / TypeScript) | Étudiant 42**
-
-Passionné par la **Programmation Système** et le **Développement Web Temps Réel**, je construis des solutions robustes de bas niveau (**C**) jusqu'aux applications Full-Stack conteneurisées (**Docker**).
-
 ---
 
-### 🌟 Compétences Techniques & Badges
+### 🌟 Technical Skills & Badges
 
-| Catégorie | Compétences & Technologies |
+| Category | Skills & Technologies |
 | :--- | :--- |
-| **Langages C/Système** | C, C++, Programmation Système (fork, pipe), Gestion de Mémoire |
+| **C/System Languages** | C, C++, System Programming (fork, pipe), Memory Management |
 | **Web/Full-Stack** | TypeScript, Node.js, WebSockets, HTML5, CSS (TailwindCSS) |
-| **DevOps & BDD** | Docker, Conteneurisation, Base de Données (SQL/NoSQL) |
-| **Algorithmique** | Ray-Casting, Trigonométrie, Optimisation, Rendu graphique bas niveau |
+| **DevOps & DB** | Docker, Containerization, Database (SQL/NoSQL) |
+| **Algorithmics** | Ray-Casting, Trigonometry, Optimization, Low-Level Graphics Rendering |
 
 <br>
 
@@ -28,29 +24,29 @@ Passionné par la **Programmation Système** et le **Développement Web Temps R�
 
 ---
 
-### 🚀 Mes Projets Majeurs
+### 🚀 Major Projects
 
-Voici une sélection de mes travaux les plus techniques et complexes.
+Here is a selection of my most technical and complex works.
 
-#### 1. ft\_transcendence : Plateforme Full-Stack Temps Réel
-* **Description :** Conception et développement d'une **Single Page Application (SPA)** Full-Stack. Maîtrise des **WebSockets** pour le temps réel, architecture conteneurisée **Docker**, gestion sécurisée des utilisateurs et des statistiques de performance (Elo).
+#### 1. ft\_transcendence: Real-Time Full-Stack Platform
+* **Description:** Design and development of a **Single Page Application (SPA)** Full-Stack. Proficiency in **WebSockets** for real-time communication, **Docker** containerized architecture, secure user management, and performance statistics (Elo).
 * **https://github.com/ThomasHWD/ft_transcendence**
 
-#### 2. Cub3D : Moteur 3D (Ray-Casting)
-* **Description :** Implémentation en **C** d'un moteur de rendu 3D de type FPS (inspiré de Wolfenstein3D).
-* **Focus Technique :** Application de l'algorithme de **Ray-Casting**, calculs basés sur la **trigonométrie** et la manipulation des pixels pour une performance optimale.
+#### 2. Cub3D: 3D Engine (Ray-Casting)
+* **Description:** **C** implementation of a FPS-style 3D rendering engine (inspired by Wolfenstein3D).
+* **Focus Technique:** Application of the **Ray-Casting** algorithm, calculations based on **trigonometry**, and pixel manipulation for optimal performance.
 * **https://github.com/ThomasHWD/Cub3D**
 
-#### 3. Minishell : Interpréteur de Commandes Unix (Shell)
-* **Description :** Implémentation en **C** d'un shell minimal inspiré de Bash. Le projet démontre la **maîtrise du bas niveau** (Parsing, gestion d'erreurs) et de la **Programmation Système** : gestion des **processus (`fork`)**, **chaînage de commandes (`pipe`)** et des **redirections d'E/S**.
+#### 3. Minishell: Unix Command Interpreter (Shell)
+* **Description:** **C** implementation of a minimal shell inspired by Bash. The project demonstrates **low-level mastery** (Parsing, error handling) and **System Programming**: management of **processes (`fork`)**, **command chaining (`pipe`)**, and **I/O redirections**.
 * **https://github.com/ThomasHWD/Minishell**
 
 ---
 
-### 📧 Me Contacter
+### 📧 Contact Me
 
 <p align="left">
   <a href="mailto:henwoodthomas95@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: henwoodthomas95@gmail.com" />
   </a>
-  </p>
+</p>
