@@ -7,7 +7,7 @@
 | Category | Skills & Technologies |
 | :--- | :--- |
 | **C/System Languages** | C, C++, System Programming (fork, pipe), Memory Management |
-| **Web/Full-Stack** | TypeScript, Node.js, WebSockets, HTML5, CSS (TailwindCSS) |
+| **Web/Full-Stack** | TypeScript, Node.js, WebSockets, HTML5, CSS (TailwindCSS), React |
 | **DevOps & DB** | Docker, Containerization, Database (SQL/NoSQL) |
 | **Algorithmics** | Ray-Casting, Trigonometry, Optimization, Low-Level Graphics Rendering |
 
@@ -19,6 +19,7 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -48,5 +49,8 @@ Here is a selection of my most technical and complex works.
 <p align="left">
   <a href="mailto:henwoodthomas95@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: henwoodthomas95@gmail.com" />
+  </a>
+  <a href="https://LIEN_VERS_TON_PORTFOLIO.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
   </a>
 </p>
