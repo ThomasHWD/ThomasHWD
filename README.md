@@ -50,7 +50,7 @@ Here is a selection of my most technical and complex works.
   <a href="mailto:henwoodthomas95@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: henwoodthomas95@gmail.com" />
   </a>
-  <a href="https://portfolio-inky-two-80.vercel.app" target="_blank">
+  <!-- <a href="https://portfolio-inky-two-80.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
+  </a> -->
 </p>
