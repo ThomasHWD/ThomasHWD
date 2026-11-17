@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=190&section=header&text=Thomas%20Henwood&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20AI%2C%20Systems%20%26%20Backend&descAlignY=60&descSize=18" alt="Thomas Henwood" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:3b82f6&height=190&section=header&text=Thomas%20Henwood&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20AI%20%C2%B7%20Systems%20%C2%B7%20Backend&descAlignY=60&descSize=18" alt="Thomas Henwood" />
 
 <a href="https://github.com/ThomasHWD">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Software+Engineer;Building+RAG-powered+AI+products;From+C%2B%2B+systems+to+production+AI+platforms" alt="Typing SVG" />
